@@ -1,4 +1,4 @@
-# Simple Local RAG (Notebook)
+# Local RAG (Notebook)
 
 This project demonstrates a local Retrieval-Augmented Generation (RAG) workflow using a notebook-first approach.
 
